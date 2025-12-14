@@ -1,0 +1,55 @@
+body.bg-dark {
+    color: #f1f1f1;
+}
+
+.bg-dark .form-control, .bg-dark .form-select, .bg-dark textarea {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    color: #fff !important;
+}
+
+.bg-dark .form-control::placeholder {
+    color: #ccc;
+}
+
+.form-control, .form-select {
+    background: rgba(255, 255, 255, 0.12);
+    border: none;
+    color: white;
+}
+
+.form-select option {
+    color: #000 !important;
+    background: #fff !important;
+}
+
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.navbar-brand{
+    font-family: 'Righteous', cursive;
+}
+
+.link a{
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 10px;
+    color: #fff;
+}
+
+.link a:hover .bi-facebook{
+    color: #3b5998;
+}
+
+.link a:hover .bi-github{
+    color: #ccc;
+}
+
+.link a:hover .bi-instagram{
+    color: #C13584;
+}
+
+.link a:hover .bi-twitter{
+    color: #1DA1F2;
+}
